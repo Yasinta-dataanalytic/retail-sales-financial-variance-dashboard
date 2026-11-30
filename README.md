@@ -178,7 +178,11 @@ retail-sales-financial-variance-dashboard/
 - Refreshing the data requires updating the CSV file paths in Power Query; they point to the author's local folder.
 
 ---
+## Power BI Dashboard
 
+A four-page interactive dashboard built on the same data. See [11_power_bi](11_power_bi/) for the .pbix file, screenshots and key findings.
+
+![Overview](11_power_bi/page1_overview.png)
 ## 11. Author
 
 **Yasinta**, Dar es Salaam, Tanzania. Sales and Marketing professional with a finance and banking degree, transitioning into data analytics.
