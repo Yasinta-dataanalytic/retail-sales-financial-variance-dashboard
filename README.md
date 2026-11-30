@@ -95,6 +95,7 @@ All measures are in [`06_dax/dax_measures.md`](06_dax/dax_measures.md), and ever
 A one-page interactive Overview with Year, Month, Region and Category slicers, eight KPI and highlight cards, six charts and a Key Insights panel. Layout, design decisions and limitations are documented in [`08_dashboard/dashboard.md`](08_dashboard/dashboard.md). The workbook is in [`04_excel_workbook/`](04_excel_workbook/).
 
 
+
 ### Using the workbook
 
 Open [`04_excel_workbook/retail_sales_dashboard.xlsm`](04_excel_workbook/retail_sales_dashboard.xlsm) in desktop Excel. The slicers, PivotTables and charts work immediately, because the Data Model is stored inside the file. Click **Enable Content** if Excel asks about macros.
@@ -181,7 +182,10 @@ retail-sales-financial-variance-dashboard/
 
 A four-page interactive dashboard built on the same data. See [11_power_bi](11_power_bi/) for the .pbix file, screenshots and key findings.
 
-![Overview](11_power_bi/page1_overview.png)
+![Overview](11_power_bi/page1_overview.png) <img width="1203" height="673" alt="page2_sales" src="https://github.com/user-attachments/assets/d3de2afa-bc5a-40eb-af64-dc7ac99a2dd0" /><img width="1201" height="680" alt="page3_regions" src="https://github.com/user-attachments/assets/65cde5fb-8cd9-4f70-8fbe-af7a1e2f7a51" /><img width="1205" height="672" alt="page4_team" src="https://github.com/user-attachments/assets/8d754f04-cb84-43a9-baba-23b150d96542" />
+
+
+
 ## 11. Author
 
 **Yasinta**, Dar es Salaam, Tanzania. Sales and Marketing professional with a finance and banking degree, transitioning into data analytics.
