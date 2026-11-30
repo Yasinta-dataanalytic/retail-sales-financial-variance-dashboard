@@ -94,6 +94,9 @@ All measures are in [`06_dax/dax_measures.md`](06_dax/dax_measures.md), and ever
 
 A one-page interactive Overview with Year, Month, Region and Category slicers, eight KPI and highlight cards, six charts and a Key Insights panel. Layout, design decisions and limitations are documented in [`08_dashboard/dashboard.md`](08_dashboard/dashboard.md). The workbook is in [`04_excel_workbook/`](04_excel_workbook/).
 
+<img width="1100" height="548" alt="dashboard_demo (3)" src="https://github.com/user-attachments/assets/267d4ee5-d025-42ce-8bf1-04425e814371" />
+
+
 
 
 ### Using the workbook
