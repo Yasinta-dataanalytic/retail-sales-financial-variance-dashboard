@@ -1,9 +1,9 @@
 # End-to-End Retail Sales Performance & Financial Variance Dashboard
 An end-to-end retail analytics project: cleaning deliberately messy data with Power Query, building a Power Pivot data model, writing DAX measures for Actual vs Budget variance, and presenting the results in an interactive Excel dashboard and a four-page Power BI dashboard. All data is simulated for a Tanzanian multi-store retailer (TZS).
 
- ![Power BI dashboard demo](11_power_bi/dashboard_demo.gif)
-<img width="960" height="533" alt="dashboard_demo" src="https://github.com/user-attachments/assets/ba409599-1027-4b27-89cc-f3f48f138103" />
+ ![Power BI ddemo](11_power_bi/dashboard_demo.gif)
 
+<img width="960" height="538" alt="dashboard_demo" src="https://github.com/user-attachments/assets/28f07c8e-8d81-4521-8db8-21ce7c92d15c" />
 
 
 > **Status:** Complete. Data cleaning, star-schema data model, DAX measures, Excel dashboard, VBA automation and the four-page Power BI dashboard are finished.
@@ -185,7 +185,9 @@ retail-sales-financial-variance-dashboard/
 
 A four-page interactive dashboard built on the same data. See [11_power_bi](11_power_bi/) for the .pbix file, screenshots and key findings.
 
-![Overview](11_power_bi/page1_overview.png) <img width="1203" height="673" alt="page2_sales" src="https://github.com/user-attachments/assets/d3de2afa-bc5a-40eb-af64-dc7ac99a2dd0" /><img width="1201" height="680" alt="page3_regions" src="https://github.com/user-attachments/assets/65cde5fb-8cd9-4f70-8fbe-af7a1e2f7a51" /><img width="1205" height="672" alt="page4_team" src="https://github.com/user-attachments/assets/8d754f04-cb84-43a9-baba-23b150d96542" />
+ <img width="1348" height="747" alt="Overview" src="https://github.com/user-attachments/assets/186d1c40-aaee-4dd0-8179-3cd1f2afd9aa" /> <img width="1339" height="736" alt="Screenshot 2026-11-30 152809" src="https://github.com/user-attachments/assets/a292b3d8-af5a-4884-9498-c47b2bae2a42" />
+
+ /><img width="1201" height="680" alt="page3_regions" src="https://github.com/user-attachments/assets/65cde5fb-8cd9-4f70-8fbe-af7a1e2f7a51" /><img width="1205" height="672" alt="page4_team" src="https://github.com/user-attachments/assets/8d754f04-cb84-43a9-baba-23b150d96542" />
 
 
 
