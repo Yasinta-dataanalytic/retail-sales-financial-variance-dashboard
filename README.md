@@ -1,14 +1,12 @@
 # End-to-End Retail Sales Performance & Financial Variance Dashboard
+An end-to-end retail analytics project: cleaning deliberately messy data with Power Query, building a Power Pivot data model, writing DAX measures for Actual vs Budget variance, and presenting the results in an interactive Excel dashboard and a four-page Power BI dashboard. All data is simulated for a Tanzanian multi-store retailer (TZS).
 
-An end-to-end Excel analytics project: cleaning deliberately messy retail data with **Power Query**, building a **Power Pivot data model**, writing **DAX measures** for Actual vs Budget variance, and presenting an interactive one-page dashboard. All data is **simulated** for a Tanzanian multi-store retailer (TZS).
-
-![Interactive dashboard demo]
-<img width="1100" height="548" alt="dashboard_demo" src="https://github.com/user-attachments/assets/a1f08bde-4bf0-4b64-97d6-c189786eb5a4" />
-
+ ![Power BI dashboard demo](11_power_bi/dashboard_demo.gif)
+<img width="960" height="533" alt="dashboard_demo" src="https://github.com/user-attachments/assets/ba409599-1027-4b27-89cc-f3f48f138103" />
 
 
-> **Status:** > **Status:** Data cleaning, the star-schema data model, DAX measures, the interactive dashboard and VBA automation are complete. The final write-up is in progress.
 
+> **Status:** Complete. Data cleaning, star-schema data model, DAX measures, Excel dashboard, VBA automation and the four-page Power BI dashboard are finished.
 ---
 
 ## 1. Business problem
@@ -95,6 +93,8 @@ All measures are in [`06_dax/dax_measures.md`](06_dax/dax_measures.md), and ever
 ## 6. Dashboard
 
 A one-page interactive Overview with Year, Month, Region and Category slicers, eight KPI and highlight cards, six charts and a Key Insights panel. Layout, design decisions and limitations are documented in [`08_dashboard/dashboard.md`](08_dashboard/dashboard.md). The workbook is in [`04_excel_workbook/`](04_excel_workbook/).
+<img width="960" height="533" alt="dashboard_demo" src="https://github.com/user-attachments/assets/ba409599-1027-4b27-89cc-f3f48f138103" />
+
 
 ### Using the workbook
 
